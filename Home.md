@@ -8,7 +8,7 @@ This project aims to address these issues by offering standardised implementatio
 
 > We are currently in the process of preparing the initial code for public release, along with all necessary documentation. Please check back soon!
 
-# Currently following people are contributing the the SMRT project:
+# Currently following people are contributing the the SMT project:
 
 * Dr. Rafael Camacho - KU Leuven, Belgium
 * Yasser Gidi - McGill University, Canada
